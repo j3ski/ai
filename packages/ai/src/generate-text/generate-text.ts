@@ -424,7 +424,7 @@ A function that attempts to repair a tool call that failed to parse.
 
           const { toolChoice: stepToolChoice, tools: stepTools } =
             await prepareToolsAndToolChoice({
-              tools,
+              tools: prepareStepResult?.tools ?? tools,
               toolChoice: prepareStepResult?.toolChoice ?? toolChoice,
               activeTools: prepareStepResult?.activeTools ?? activeTools,
             });

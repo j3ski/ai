@@ -29,6 +29,7 @@ export type PrepareStepResult<
       model?: LanguageModel;
       toolChoice?: ToolChoice<NoInfer<TOOLS>>;
       activeTools?: Array<keyof NoInfer<TOOLS>>;
+      tools?: NoInfer<TOOLS>;
       system?: string;
       messages?: Array<ModelMessage>;
     }
